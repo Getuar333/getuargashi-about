@@ -77,6 +77,8 @@ export const projects: Project[] = [
     livePreview: null,
     repository: "https://github.com/ertihoxha5/RestaurantSystem",
   },
+
+  //geti is here 
   {
     number: "07",
     title: "UNITED STADIUM SEAT SELECTION",
